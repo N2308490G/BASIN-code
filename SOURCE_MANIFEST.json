@@ -1,0 +1,19 @@
+{
+  "algorithm": "BASIN",
+  "frozen_research_version": "0.3.1",
+  "release_api_version": "1.0.0",
+  "repository": "https://github.com/N2308490G/BASIN-code",
+  "source_artifact": "BASIN_Code_Artifact.zip",
+  "algorithm_ast_equivalence_after_api_name_normalization": true,
+  "files": {
+    ".gitignore": "82057040e92f494dfcabea853aede6d6026055505c0c48f0e4d4a85c59ebc8ef",
+    "archive/basin_v03_final.py": "f5d50dab02c56d1d0584c0f565dd91491b46c9eb40f23564022f9ef2b5746ca9",
+    "basin_optimizer.py": "92e1ea2d08da0d9f6d05972b192c5aab80568ff8d25219ae17960649f005363e",
+    "data/photowatt_pwp201.csv": "765a5e8d408fc6736e815e8f9adb959d9846c9a87fda5ae7e1d992e3a717cba1",
+    "data/rtc_france.csv": "72746e1655e67fbbc71fde7703010d1a13d4e42e2e0d5f5e4950f233aa330312",
+    "evaluators.py": "eff62f0032c37fab1e507706341af8272d895b7c741018413c14f07e7bd7ef59",
+    "README.md": "5a49fc728d15bef285b3c62384b95ff7bec9326992442d3b356e4dc6f3b1ff77",
+    "reproduce_demo.py": "d48eb3ca84fbae3d7ede40f4a22bbd3220a2b73c6cc0f27a650c4b8a87c08270",
+    "requirements.txt": "0cdc049bf10490d41474deb07267eedac793b4bf560f26ca35d3495171412eef"
+  }
+}

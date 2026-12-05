@@ -1,4 +1,4 @@
-"""BASIN: Budget-Aware Heterogeneous Multi-Basin Memetic Optimizer.
+"""BASIN: Budget-Aware Search with Improvement Normalization.
 
 Unified SWEVO-aligned Memetic Portfolio Architecture (Zero Metaphors, Zero Magic Thresholds):
   1. Heterogeneous Active Basin Portfolio (K=4 basins sharing an exact scalar-FE ledger

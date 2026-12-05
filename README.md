@@ -1,6 +1,6 @@
 # BASIN
 
-Reference implementation accompanying **BASIN: A budget-aware heterogeneous multi-basin memetic optimizer with application to photovoltaic diode and frequency-modulated wave identification**.
+Reference implementation accompanying **BASIN: Budget-Aware Search with Improvement Normalization**.
 
 Authors: Wenbiao Yang, Kewen Xia, Wenli Shang, and Zheng Zhou.
 
